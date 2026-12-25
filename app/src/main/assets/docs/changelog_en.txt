@@ -1,0 +1,200 @@
+Changelog
+
+v2.85
+- The More menu on the bottom bar now opens as a native popup menu
+- Properties: removed the Copy path, Copy name and Calculate hash buttons
+- Properties: the path now sits right below the name, in the same color as the hash links with an underline; a long press copies it
+- Properties: hashes are computed by tapping the CRC32 / MD5 / SHA-1 / SHA-256 links directly
+
+v2.81
+- Fixed the blank "New tab" page showing on first launch
+- Fixed a blank entry that could appear in the drawer bookmark list
+- Added Open source licenses and the project address to the About page, with complete third-party notices
+- Rewrote the introduction for general users; internal development constraints moved to the developer entry
+- Cleaned up redundant explanatory text in Settings and About
+
+v2.80
+- Fixed some issues
+
+v2.30
+- Recycle bin index moved to private files/recycle_index; legacy public index.tsv is migrated automatically on first access, so deleting the public index no longer hides recycle entries
+- Removed the media-library checkbox from the delete confirmation dialog; the Settings switch is now the single control
+- Added a separate Multi-threaded recycle switch in Settings for parallel renames when batch-moving items into the recycle bin; permanent delete keeps its own switch
+- Raised the log file limit to 100MB, keeping the newest about 50MB when exceeded
+
+v2.29
+- Long internal toast messages now truncate in the middle, keeping the beginning and end
+
+v2.28
+- In-app notices now use the app’s internal toast; completed file operations still show a system toast if you have left the page
+
+v2.26
+- Changed the post-operation locate highlight to light yellow so it is distinct from multi-select highlighting
+- Swiping past the last tab now creates a new tab directly
+
+v2.25
+- Updated the app icon
+
+v2.23
+- After pasting, creating or renaming an item, the list now scrolls to it and briefly highlights it
+
+v2.22
+- Scaled up the archive file icon proportionally
+
+v2.21
+- Fixed incorrect photo orientation in some thumbnails and in the image viewer
+- Added a Details button in the image viewer to show resolution, EXIF and other image information
+- The image viewer now supports swiping left and right to switch to the previous/next image in the same folder
+- Swapped the positions of Refresh and New in the bottom bar
+- Opening files with other apps now uses a separate task, shown as its own card in the recent apps screen
+
+v2.20
+- Fixed an issue where overwrite paste or restore could lose the original file; failed operations now keep or restore the original
+- Fixed an issue where copying into the same folder could delete the source; it is now skipped automatically
+- Fixed an issue where a recycle bin write failure could accidentally delete files
+- Fixed remaining items disappearing from the list after emptying the recycle bin partially failed
+- Fixed the clipboard being cleared after a failed paste; it is now kept for retrying
+- If cleaning up a backup of the old target fails, the backup is kept and a notice is shown
+
+v2.19
+- Updated the archive icon
+- Reduced the folder icon size so it matches other file type icons
+
+v2.18
+- Added "File icon size" in Settings, defaulting to 80% and adjustable as needed
+
+v2.16
+- Fixed the file type icons appearing too small
+
+v2.15
+- Renamed the app to “M文件”
+- Updated the default icons for archive, TXT, DOCX, XLSX, PPTX, PDF, image, video, code, web, APK, font, and eBook files
+
+v2.13
+- Updated the app icon
+
+v2.12
+- Updated the app icon
+
+v2.11
+- Bookmarks now include the Internal storage root by default; it can be removed by long-press like any other bookmark
+
+v2.10
+- Removed the root directory feature and the fixed Root and Internal storage drawer labels; all bookmarks can now be deleted by long-press
+
+v2.8
+- Fixed entering the root directory / showing a failure and blank list without root
+- Added "Grid columns" in Settings with Auto and 2, 3, 4, 5 columns
+- The operation log page now scrolls to the bottom after loading and adds an "Open externally" button to view the full log in a system text editor
+- Raised the log file limit to 10MB; when exceeded, the newest about 5MB is kept
+- The floating paste button is now disabled immediately after click to prevent repeated taps; it re-enables after cancel or failure
+- Permanent delete and empty recycle bin now show a detailed progress panel, with counts accumulating across multiple storage volumes
+- Lowered the minimum supported Android version back to Android 5.0 (API 21)
+
+v2.6
+- The minimum supported Android version is raised to Android 8.0 (API 26)
+- Single-file copy now uses chunked FileChannel transfers instead of Java stream copies; copy progress shows copied bytes and total bytes so multi-gigabyte files show accurate ongoing progress
+- Per-item delete and copy logs are now written at the final execution points: every deleted file or directory, every copied file and every created directory is logged with its actual path, and failure details remain fully logged
+
+v2.5
+- Added a "Multi-threaded delete" switch in Settings: when on, permanent delete and recycle bin permanent purge use CPU cores minus 1 worker threads; when off, delete is serial so the two modes can be compared; moving to recycle bin does not use worker threads
+
+v2.3
+- Folder properties now recursively count and show the number of files and folders inside
+- Copy, paste, move and delete show a detailed progress panel above the bottom toolbar with operation type, processed count, total or processed item count, and the current path
+- Added a "Multi-threaded copy" switch in Settings: when on, file data copy uses CPU cores minus 1 worker threads; when off, copy is serial so the two modes can be compared
+- Media library refresh is now on demand: copy, move, create, rename and restore refresh newly created paths; delete does not refresh the media library by default and the delete confirmation has a "Refresh system media library after deleting" checkbox; Settings also controls the default behavior for copy/move and delete separately
+
+v2.2
+- After creating, copying, moving, renaming, deleting, moving to recycle bin, restoring permanently deleting or emptying files, the system media library is refreshed automatically in the background
+- File operation and exception logs are now written at the underlying function that actually performs the operation, so the recorded paths and results match the actual execution
+
+v2.1
+- Restores the parent folder's previous scroll position when returning from a subfolder; entering any folder still starts at the top
+- Background errors are now graded: file-safety failures (copy, paste, delete, rename, create, recycle restore/permanent delete/empty) show a non-cancelable dialog; ordinary background failures (thumbnails, directory reading, properties/hash, storage capacity, viewer) use a small in-app notice bar in the bottom-left corner, with full details still written to the operation log
+- Multiple in-app notice bars stack upward from the bottom-left and each disappears after 2 seconds without blocking input
+- Thumbnail failures now show a brief filename notice instead of repeatedly popping blocking dialogs while scrolling
+
+v2.0
+- Entering a folder, returning to a parent folder and creating a new tab now show the current folder list immediately instead of clearing it and waiting for all folder child counts, removing the roughly 1-second blank screen when entering the storage root
+- Folder first-level child counts are now calculated in the background after the list appears, then only the matching count text is refreshed per row without rebinding the whole list
+
+v1.9
+- Improved the swipe gesture for switching tabs: when the finger is within 60 degrees of vertical, scrolling the list takes priority to avoid accidentally switching tabs during slightly slanted vertical swipes; only clearly horizontal swipes switch tabs
+
+v1.8
+- Fixed the blank tab shown on first launch and when creating a new tab, which also failed to load the folder
+- The tab strip now blends into the header background with a shorter height; the selected tab uses a subtle lighter background
+- Reduced icon and thumbnail slot sizes in List, Grid and Detail views and tightened row height so more items fit on one screen
+- Thumbnail caching now detects changes in file size, modification time, ctime and inode and refreshes automatically after an image is edited; manually refreshing the current folder forces its thumbnails to be regenerated
+
+v1.6
+- The drawer storage panel now reads capacity in the background whenever the drawer opens: until the read succeeds it shows only a "Reading storage info…" placeholder instead of stale values, then shows used/total, percentage and the progress bar
+- If reading storage capacity fails, the panel shows a failure placeholder and an explicit error dialog with the reason; open the drawer again to retry
+- All background tasks (directory scan, file operations, properties/hash, thumbnails, recycle bin, text/media viewer, update check) now show an explicit error dialog on failure instead of failing silently; bulk thumbnail failures are combined into one notice
+
+v1.5
+- Storage usage and a progress bar are shown at the bottom of the drawer and refresh automatically every time it opens
+- Bookmarks permanently show Internal storage and Root, which cannot be deleted; user-added bookmarks can still be deleted by long-press
+- Added left padding to the tab strip so the first tab no longer touches the screen edge
+- Recycle bin, Settings, Operation log and About in the drawer now open directly without closing the drawer first and causing a double flash
+- Tab switching, directory refresh, sorting and child counts now run in the background; switching tabs shows the existing list immediately
+- Added a 2dp thin progress bar below the tab strip showing background task activity in real time
+- Folder child counts are now separate grey small text: on the right in List/Detail views, below the name in Grid view
+- Enlarged file type icons and unified them as solid colored rounded backgrounds with white glyphs; thumbnails use the same rounded slot
+- Fixed the app signing key so later versions can be installed over previous ones (uninstall the old v1.4 once when upgrading from v1.4)
+
+v1.4
+- Recycle bin switched to a flat layout: each deleted item is stored under items/<id>/<original name> without mirroring the original folder hierarchy, so deleting a whole folder needs only one top-level move; the recycle page and logs show the original path and deletion time, and legacy recycle data stays compatible
+- Bottom toolbar adjusted: Select All moved to multi-select mode; normal mode adds View Mode with List / Grid / Detail layouts
+- Single-item menu adds "Open as another type" with common MIME presets or a custom MIME so the system chooser lists matching apps
+- Image viewer now supports pinch zoom, double-tap zoom and panning with tiled decoding for large images
+- Fast scroll bar only appears briefly during fast scrolling or flings and can be dragged on the right edge
+- Folder names show a first-level child count, e.g. DCIM (3)
+- Name sorting supports Chinese pinyin: folders first, English before Chinese, Chinese by pinyin
+- Unknown file types use a rounded-rectangle extension badge with one fixed color per first letter (26 colors)
+- Long top-bar paths now ellipsize in the middle; tab headers show only the current folder name
+- System status bar follows the theme accent on Settings and other secondary pages
+- Drawer and tab switching now use AndroidX DrawerLayout, ViewPager2 and RecyclerView with fling support
+
+v1.3
+- Bottom toolbar now shows icons only with a more compact height
+- Fixed the name-conflict dialog not showing its options
+- Copy, cut and closing the floating paste button no longer show a Toast; closing the paste button also clears the clipboard
+- "More" is now available in multi-select: multi-item properties (file/folder counts, total size, copy all paths) and batch share
+- Added sort by type (ascending/descending)
+- Swipe left anywhere inside the open drawer to close it; drawer and tab switching both support fast fling
+- Recycle bin now mirrors the original directory layout, with numbered names on collision; entries show deletion date/time
+- Restore, delete permanently and empty in the recycle bin, as well as new/copy/cut/rename/paste/delete inside .hm_recycle, require a second confirmation and an addition captcha
+- Deleting inside the recycle bin is always permanent and never adds entries back into the recycle bin
+- Enlarged file and folder icons; added dedicated icons for web, code, Word, Excel, PowerPoint, PDF, fonts and e-books; redrew the archive icon
+- The close button of the floating paste button clears the clipboard directly
+- Thumbnails prioritize visible rows and use a disk thumbnail cache; text files are no longer parsed for previews
+- New file/folder names are prefilled and duplicates automatically get (1), (2) suffixes
+- Slightly deeper highlight for selected rows in multi-select
+- Current tab selection is kept when leaving and returning to the app; switching tabs still clears the old tab selection
+- File name in Properties can be copied
+
+v1.2
+- Multi-select now highlights whole rows with no checkmarks; long-press in select mode performs Shift-style range selection
+- Redesigned file type icons; APK packages, text files and audio covers now show thumbnails
+- Added a fast scroll bar to the list
+- Header now shows the full path relative to internal storage
+- Restyled the selected tab and added a divider between the tab strip and the list
+- New persistent bottom toolbar: Search, New, Refresh, Sort, Select all
+- Search filters the current folder only (non-recursive)
+- Single-item menu adds Add to bookmarks and Open in new tab
+- Properties dialog adds hash calculation: CRC32, MD5, SHA-1, SHA-256
+- The recycle bin folder is no longer hidden; operating on its contents asks for confirmation twice
+- Swipe right anywhere inside the open drawer to close it
+- Lists refresh automatically on tab switch, on returning to the app and on coming back from a subfolder
+
+v1.0
+- First release: multi-tab with horizontal swipe, side drawer and bookmarks, multi-select batch operations
+- Cross-tab copy/cut/paste with a floating paste button; clipboard auto-clears after paste
+- Per-volume recycle bin with restore, permanent delete and empty
+- Asynchronous image and video thumbnails with memory and disk cache
+- Persistent operation log and global crash logging in the private directory
+- Built-in image, video and text viewers
+- Light/dark themes, 6 accent colors, 6 languages
+- Properties dialog with copy path and copy name

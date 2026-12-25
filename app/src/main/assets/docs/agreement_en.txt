@@ -1,0 +1,31 @@
+M File User Agreement
+Version 1.0 · December 25, 2026
+
+Welcome to M File. Please read this agreement carefully before use, paying particular attention to the clauses concerning data backup and limitation of liability. **By tapping "Agree", you confirm that you have read and accept all terms of this agreement.** If you do not agree, tap "Decline" to exit and do not use this software.
+
+1. Parties and Scope
+This agreement is entered into between you and the developer of M File ("the Developer") regarding your use of M File (package name: com.hm.filemanager, "the Software"). The Software is a local file management tool for Android devices.
+
+2. Nature of the Software
+The Software is provided free of charge by an individual developer. The Developer may adjust features, stop updating or discontinue the Software as circumstances require, without individual notice.
+
+3. Terms of Use
+You shall comply with the laws and regulations of your jurisdiction and shall not use the Software for any unlawful activity. All file operations performed by the Software are based on your selections and confirmations in the interface; please verify the target files and paths before operating.
+
+4. Data and Backup
+File management involves direct operations on storage. **For important data, you are advised to keep your own backups separately.**
+
+5. Third-party Components
+Some features of the Software (such as RAR extraction) use third-party open-source components. Their copyright and license notices are shown under "Open source licenses" on the About page, and such components are governed by their respective licenses.
+
+6. Privacy and Logs
+The Software does not collect your personal information and does not upload your file contents. Exception and crash information (LogDog logs) generated during operation is stored only in the app's private directory for troubleshooting and is not actively transmitted.
+
+7. Disclaimer and Limitation of Liability
+The Software is provided "as is", and the Developer makes no express or implied promise or warranty of any kind, including but not limited to merchantability, fitness for a particular purpose, accuracy, uninterrupted or error-free operation, or freedom from design defects. **To the maximum extent permitted by law, the Developer shall not be liable for any file damage, data loss or other loss arising from the use of or inability to use the Software; except in cases of the Developer's intent or gross negligence.** If any provision of this agreement is held invalid or unenforceable, the validity of the remaining provisions shall not be affected.
+
+8. Changes to This Agreement
+The Developer may update this agreement as the Software evolves. Updated terms will be presented again at launch, and you may continue using the Software only after tapping "Agree".
+
+9. Dispute Resolution
+Any dispute arising from this agreement or from the use of the Software shall first be resolved through friendly negotiation; failing that, it shall be resolved under the law applicable in your jurisdiction by the competent authority.

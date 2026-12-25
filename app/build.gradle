@@ -1,0 +1,53 @@
+apply plugin: 'com.android.application'
+
+android {
+    compileSdkVersion 33
+    buildToolsVersion "33.0.2"
+
+    defaultConfig {
+        applicationId "com.hm.filemanager"
+        minSdkVersion 21
+        targetSdkVersion 33
+        versionCode 85
+        versionName "2.85"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    buildTypes {
+        debug {
+            zipAlignEnabled true
+        }
+        release {
+            minifyEnabled false
+            zipAlignEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    lintOptions {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+
+    implementation('org.apache.commons:commons-compress:1.26.2') {
+
+        exclude group: 'org.apache.commons', module: 'commons-lang3'
+        exclude group: 'commons-codec', module: 'commons-codec'
+    }
+    implementation 'commons-io:commons-io:2.16.1'
+    implementation 'org.tukaani:xz:1.9'
+    implementation 'net.lingala.zip4j:zip4j:2.11.5'
+    implementation 'androidx.core:core:1.6.0'
+    implementation 'androidx.drawerlayout:drawerlayout:1.1.1'
+    implementation 'androidx.viewpager2:viewpager2:1.0.0'
+    implementation 'androidx.recyclerview:recyclerview:1.2.1'
+    implementation 'androidx.lifecycle:lifecycle-runtime:2.3.1'
+    implementation 'com.davemorrissey.labs:subsampling-scale-image-view:3.10.0'
+}

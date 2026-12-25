@@ -1,0 +1,30 @@
+buildscript {
+    repositories {
+        mavenLocal()
+        maven { url 'https://maven.aliyun.com/repository/public/' }
+        maven { url 'https://repo.huaweicloud.com/repository/maven/' }
+        maven { url 'https://mirrors.cloud.tencent.com/nexus/repository/maven-public/' }
+        maven { url 'https://mirrors.ustc.edu.cn/maven-central/' }
+        maven { url 'https://mirrors.tuna.tsinghua.edu.cn/maven2/' }
+        google()
+        mavenCentral()
+        maven { url "https://jitpack.io" }
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:7.4.2'
+    }
+}
+
+allprojects {
+    repositories {
+        mavenLocal()
+        maven { url 'https://maven.aliyun.com/repository/public/' }
+        maven { url 'https://repo.huaweicloud.com/repository/maven/' }
+        maven { url 'https://mirrors.cloud.tencent.com/nexus/repository/maven-public/' }
+        maven { url 'https://mirrors.ustc.edu.cn/maven-central/' }
+        maven { url 'https://mirrors.tuna.tsinghua.edu.cn/maven2/' }
+        google()
+        mavenCentral()
+        maven { url "https://jitpack.io" }
+    }
+}

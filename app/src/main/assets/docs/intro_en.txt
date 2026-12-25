@@ -1,0 +1,25 @@
+M File - Introduction
+
+1. What it is
+M File is a local file manager for Android. It keeps the classic file manager layout: a drawer on the left, tabs along the top, list-based browsing. It is meant to be obvious on first launch - no tutorial needed. It only manages files on your own phone: no account, no cloud sync, no uploads.
+
+2. What you can do
+1) Browsing and views: switch between list, grid and detail views; sort by name, size, time or type; search inside the current folder.
+2) Tabs and bookmarks: create, close and swipe between tabs at the top; bookmark folders you use often in the drawer, long press to remove a bookmark or open it in a new tab.
+3) File operations: copy, cut, paste, rename, delete, create folder, create empty file, with long-press multi-select and drag selection. When a name collides, you decide whether to overwrite, skip or auto-rename.
+4) Recycle bin: deleted items go to the recycle bin first and can be restored to their original path or purged permanently. The bin lives on the same volume as your files, so deleting and restoring are instant renames instead of copies.
+5) Archives: open zip, rar, 7z, tar, gz and similar archives in place, extract selected entries or everything to the current folder, create zip archives, enter passwords for encrypted archives, handle multi-volume archives and verify integrity.
+6) Built-in viewer: images, videos and text open inside the app, with pinch zoom for large images; other formats are handed to apps already installed on your phone.
+7) Sharing and open-with: send files to other apps through the system share sheet, or open them explicitly as an image, video or another type.
+8) Operation log: every file operation is recorded, so problems can be traced by time.
+9) Appearance: light and dark themes, several accent colors, and a UI available in Simplified Chinese, Traditional Chinese, English, Japanese, Korean and Russian, following the system language.
+
+3. Where data lives
+- Operation log: private app directory files/logs/fileops.log
+- Thumbnail cache: private app directory files/thumb_cache, safe to clear at any time and never affects your files
+- Recycle bin: .hm_recycle at the root of each writable volume
+- Settings and bookmarks: preferences in the private app directory
+Uninstalling the app removes the log, cache, bookmarks and settings; files on storage and recycle bin contents are not affected.
+
+4. Privacy
+The app never uploads your data. Apart from "Check for updates" and opening the website (www.790161.xyz) it does not access the network; everything else works offline.
