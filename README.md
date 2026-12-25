@@ -1,20 +1,32 @@
-# M 文件（M File）
+<div align="center">
 
-一个干净、够快、够稳的 Android 本地文件管理器。只有一个文件管理器的本分：把你手机里的文件管好。
+# M 文件 · M File
 
-Android 5.0+ ｜ 约 3MB ｜ 无广告 ｜ 无账号 ｜ 不收集数据
+**一个干净、够快、够稳的 Android 本地文件管理器**
 
-<p align="center">
-  <img src="docs/screenshots/browser.png" width="280" alt="文件列表">
-  <img src="docs/screenshots/drawer.png" width="280" alt="侧滑抽屉">
-</p>
+Android 5.0+ ｜ 约 3 MB ｜ 无广告 ｜ 无账号 ｜ 数据不出手机
 
-## 为什么用它
+[![Download](https://img.shields.io/badge/Download-Release_v2.85-1976D2?logo=github&logoColor=white)](../../releases)
+[![Android](https://img.shields.io/badge/Android-5.0%2B-3DDC84?logo=android&logoColor=white)](#)
+[![Size](https://img.shields.io/badge/APK-~3%20MB-1976D2)](#)
+[![Ads](https://img.shields.io/badge/ads-none-4CAF50)](#)
+[![Offline](https://img.shields.io/badge/network-offline_by_default-607D8B)](#)
+
+<br>
+
+<img src="docs/screenshots/browser.png" width="300" alt="文件列表">
+&nbsp;&nbsp;&nbsp;
+<img src="docs/screenshots/drawer.png" width="300" alt="侧滑抽屉">
+
+</div>
+
+## 为什么是 M 文件
 
 - **纯本地**：不注册、不登录、不上传。除了检查更新和打开官网，不访问网络。
-- **轻**：安装包约 3MB，界面全部用原生 View 手写，没有 Material 全家桶。
+- **轻**：安装包约 3 MB，界面全部用原生 View 手写，没有 Material 全家桶。
 - **快**：目录扫描、缩略图、复制粘贴都在后台线程，界面不卡；顶部 2dp 细进度条告诉你后台在忙什么。
 - **稳**：所有文件操作只认点击那一刻记下的绝对路径快照，列表刷新、排序、翻页都不会让操作对象错位。
+- **好上手**：左侧抽屉、顶部多标签、列表式浏览，旧式文件管理器的手感，不用学习。
 
 ## 功能
 
@@ -57,7 +69,7 @@ Android 5.0+ ｜ 约 3MB ｜ 无广告 ｜ 无账号 ｜ 不收集数据
 
 ## 下载
 
-到 [Releases](../../releases) 下载最新版本的 APK，直接安装即可。
+到 [Releases](../../releases) 下载 v2.85 的 APK，直接安装即可。
 
 ## 自己编译
 
@@ -90,23 +102,23 @@ gradle assembleRelease
 
 ---
 
-# M File
+<div align="center">
 
-A clean, fast, dependable local file manager for Android. It does one job: taking care of the files on your phone.
+## M File
 
-Android 5.0+ ｜ ~3 MB ｜ no ads ｜ no account ｜ no data collection
+**A clean, fast, dependable local file manager for Android**
 
-<p align="center">
-  <img src="docs/screenshots/browser.png" width="280" alt="File list">
-  <img src="docs/screenshots/drawer.png" width="280" alt="Navigation drawer">
-</p>
+Android 5.0+ ｜ ~3 MB ｜ no ads ｜ no account ｜ your data stays on your phone
 
-## Why
+</div>
+
+## Why M File
 
 - **Purely local**: no sign-up, no login, no uploads. It only touches the network for update checks and the official site.
 - **Light**: about 3 MB, the whole UI is hand-written with plain Android Views, no Material bundle.
 - **Fast**: directory scans, thumbnails and file copies run off the UI thread; a 2dp progress bar at the top tells you what is busy.
 - **Safe**: every file operation works on the absolute-path snapshot captured at the moment you tapped, so refreshing, sorting or paging the list can never redirect an operation.
+- **Easy to pick up**: left drawer, top tabs, list browsing — the familiar file manager feel, zero learning curve.
 
 ## Features
 
@@ -149,7 +161,7 @@ Android 5.0+ ｜ ~3 MB ｜ no ads ｜ no account ｜ no data collection
 
 ## Download
 
-Grab the latest APK from [Releases](../../releases) and install it directly.
+Grab the v2.85 APK from [Releases](../../releases) and install it directly.
 
 ## Build
 
